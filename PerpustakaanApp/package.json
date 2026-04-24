@@ -1,0 +1,11 @@
+{
+  "name": "perpustakaan-app",
+  "version": "1.0.0",
+  "private": true,
+  "description": "NPM launcher untuk aplikasi desktop PerpustakaanApp",
+  "scripts": {
+    "dev": "powershell -ExecutionPolicy Bypass -File ./run-app.ps1",
+    "start": "powershell -ExecutionPolicy Bypass -File ./run-app.ps1",
+    "dev:bat": "run-app.bat"
+  }
+}
